@@ -5,4 +5,4 @@ this project demonstrates a comprehensive data warehousing and analytics solutio
 
 **About Me**
 
-Ramnath Sundar is a seasoned financial professional with a CA from India. He has over 20+ years of experience across financial planning and analysis with a flair for technology transformation. Particularly his fascination for shaping data from different sources for business intelligence makes him the most sought after financial data architecht. 
+Ramnath Sundar is a seasoned financial professional qualified as a CA from India. He has over 20+ years of experience across financial planning and analysis with a flair for technology transformation. Particularly his fascination for shaping data from different sources for business intelligence makes him the most sought after financial data architect. 
